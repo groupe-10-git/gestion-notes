@@ -12,7 +12,7 @@ def moyenne(notes, coefficients=None):
     if any(c <= 0 for c in coefficients):
         raise ValueError("Les coefficients doivent être positifs.")
 
-    total = sum(n * c for n, c in zip(notes, coefficients))
+    total = sum(n * c for n, c in zip(notes, coefficients, strict=True))
     total_coefficients = sum(coefficients)
 
     if total_coefficients <= 0:
