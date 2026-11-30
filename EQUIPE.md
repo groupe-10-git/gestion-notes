@@ -4,4 +4,4 @@ Complétez une ligne par membre. Le login GitHub doit être celui qui apparaît 
 
 | Nom et prénom | Login GitHub | Spécialité | Rôle principal dans le projet |
 |---|---|---|---|
-| | | | |
+| Pamansie Julienne Shekina | Shekinahub| IABD| |
