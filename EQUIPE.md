@@ -7,5 +7,5 @@ Complétez une ligne par membre. Le login GitHub doit être celui qui apparaît 
 | Pamansie Julienne Shekina | Shekinahub| IABD| |
 | Branden Karless LAGMAGO MOBASSO | Branden-git | IABD |  |
 | Tristan Perrier EKWE | perrier08 | IABD |  |
-| LINGOM Anne-Sarah| Anne-Sarah-debug| Génie Logiciel | |
+| LINGOM Anne-Sarah| Anne-Sarah-debug| GL | |
 | NGWA AZEMKOU Daphne Honorine | daphne08-cloud | GL |  |
