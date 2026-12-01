@@ -56,6 +56,7 @@ pytest
 ```bash
 python -m gestion_notes donnees/exemple.csv
 python -m gestion_notes donnees/exemple.csv --export classement.csv
+python -m gestion_notes donnees/exemple.csv --json classement.json
 ```
 
 ## Tests
