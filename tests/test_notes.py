@@ -16,3 +16,7 @@ def test_mentions():
 def test_admis():
     assert admis(10)
     assert not admis(9.99)
+
+
+def test_moyenne_liste_vide():
+    assert moyenne([]) == 0
