@@ -65,6 +65,8 @@ gh pr create --base develop --fill
 - La pull request vise `develop` et contient `Closes #<n°>`.
 - Si du code a été écrit avec un outil d'IA, l'auteur le signale dans la description.
 - **Conflit avec `develop` une fois la PR ouverte** : on le résout en local avec `git merge origin/develop`, on lance les tests, puis `git push` (sans force).
+  - **Pourquoi un merge et pas un rebase à ce stade** : une fois la PR ouverte, la branche est partagée avec le relecteur. Un rebase réécrirait les commits déjà poussés (nouvelles empreintes) et obligerait à un `git push --force` : les commentaires de revue ne correspondraient plus au code, et on pourrait écraser ce qu'un relecteur a récupéré avec `gh pr checkout`.
+  - Le `git rebase -i` reste réservé au nettoyage **avant** l'ouverture de la PR, quand personne d'autre n'utilise la branche.
 
 ## 5. Revue de code
 
