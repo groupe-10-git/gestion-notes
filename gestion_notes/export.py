@@ -20,7 +20,7 @@ def exporter_json(lignes, chemin):
         donnees.append({
             "rang": rang,
             "nom": nom,
-            "moyenne": f"{moy:.2f}",
+            "moyenne": round(moy, 2),
             "mention": mention(moy)
         })
 

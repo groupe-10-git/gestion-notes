@@ -18,5 +18,5 @@ def test_export_json(tmp_path):
 
     assert donnees[0]["rang"] == 1
     assert donnees[0]["nom"] == "Carine"
-    assert donnees[0]["moyenne"] == "17.00"
+    assert donnees[0]["moyenne"] == 17.0
     assert donnees[0]["mention"] == "Très bien"
