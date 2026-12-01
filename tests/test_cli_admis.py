@@ -17,3 +17,13 @@ def test_admis_en_fin_de_ligne(capsys, tmp_path):
 def test_ajourne_en_fin_de_ligne(capsys, tmp_path):
     lignes = _lignes_classement(capsys, "Bob;8;10\n", tmp_path)
     assert lignes[0].endswith("Ajourné")
+
+
+def test_valeur_limite_10_admis(capsys, tmp_path):
+    lignes = _lignes_classement(capsys, "Eve;10;10\n", tmp_path)
+    assert lignes[0].endswith("Admis")
+
+
+def test_moyenne_9_5_ajournee(capsys, tmp_path):
+    lignes = _lignes_classement(capsys, "Bob;9;10\n", tmp_path)
+    assert lignes[0].endswith("Ajourné")
