@@ -1,0 +1,20 @@
+# Relecteurs demandés automatiquement. La dernière ligne qui correspond l'emporte.
+
+# Par défaut : toute l'équipe
+*                          @groupe-10-git/groupe-10-git
+
+# Code et tests
+/gestion_notes/            @Anne-Sarah-debug @daphne08-cloud @perrier08 @John2005-dev
+/tests/                    @Anne-Sarah-debug @daphne08-cloud @perrier08 @John2005-dev
+
+# Documentation et site
+/README.md                 @Shekinahub
+/site/                     @Shekinahub
+/outils/construire_site.py @Shekinahub
+
+# Organisation, hooks et automatisations
+/.github/                  @marcel0057 @Branden-git
+/.githooks/                @Branden-git @marcel0057
+/.github/workflows/        @Branden-git @marcel0057
+/EQUIPE.md                 @marcel0057
+/CONTRIBUTING.md           @marcel0057 @Branden-git
