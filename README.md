@@ -6,11 +6,49 @@ C'est le dépôt de départ du TP final du cours « Versionning avec Git et GitH
 
 ## Installation
 
+### Prérequis
+
+- Python 3.10 ou plus (`python --version` sous Windows, `python3 --version` sous Linux et macOS)
+- Git
+
+### Windows (Git Bash)
+
 ```bash
+git clone https://github.com/groupe-10-git/gestion-notes.git
+cd gestion-notes
 python -m venv .venv
-# Windows (Git Bash) : source .venv/Scripts/activate
-# Linux / macOS      : source .venv/bin/activate
+source .venv/Scripts/activate
 pip install -e ".[dev]"
+```
+
+Sous PowerShell, l'activation se fait avec `.venv\Scripts\Activate.ps1`.
+
+### Linux
+
+```bash
+git clone https://github.com/groupe-10-git/gestion-notes.git
+cd gestion-notes
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e ".[dev]"
+```
+
+Sur Debian et Ubuntu, si la création de l'environnement échoue, installez d'abord le module : `sudo apt install python3-venv`.
+
+### macOS
+
+```bash
+git clone https://github.com/groupe-10-git/gestion-notes.git
+cd gestion-notes
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e ".[dev]"
+```
+
+### Vérifier l'installation
+
+```bash
+pytest
 ```
 
 ## Utilisation
