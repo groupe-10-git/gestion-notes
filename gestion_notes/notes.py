@@ -3,6 +3,8 @@
 
 def moyenne(notes):
     """Moyenne arithmétique d'une liste de notes sur 20."""
+    if not notes:
+        return 0.0
     return round(sum(notes) / len(notes), 2)
 
 
