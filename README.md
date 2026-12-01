@@ -80,3 +80,7 @@ ruff check .
 1. Complétez `EQUIPE.md`.
 2. Créez les labels, milestones et issues : `python outils/initialiser_github.py --repo <organisation>/<depot>`.
 3. Lisez l'énoncé du TP : les règles de branches, de commits et de revue y sont décrites.
+
+## Site du projet
+
+https://groupe-10-git.github.io/gestion-notes/
