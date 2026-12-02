@@ -64,3 +64,18 @@ def test_tri_invalide(tmp_path):
     # 3. Vérifier qu'argparse refuse l'option (SystemExit)
     with pytest.raises(SystemExit):
         main()
+def test_export_csv_trie_par_nom(tmp_path):
+    # 1. Fichier de notes
+    fichier = tmp_path / "notes.csv"
+    fichier.write_text("Bella;13\nAbena;13\nCarine;17\n", encoding="utf-8")
+    export_csv = tmp_path / "export.csv"
+
+    # 2. Simuler l'export avec --tri nom
+    sys.argv = ["gestion_notes", str(fichier), "--tri", "nom", "--export", str(export_csv)]
+    main()
+
+    # 3. Lire le fichier CSV exporté
+    contenu = export_csv.read_text(encoding="utf-8")
+
+    # 4. Vérifier que "Abena" apparaît avant "Bella" et "Carine"
+    assert contenu.index("Abena") < contenu.index("Bella") < contenu.index("Carine")
