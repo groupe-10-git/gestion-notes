@@ -1,0 +1,27 @@
+name: Fermeture des objectifs terminés
+
+on:
+  issues:
+    types: [edited]
+
+permissions:
+  issues: write
+
+jobs:
+  fermer:
+    if: github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fermer l'issue si toutes les cases sont cochées
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMERO: ${{ github.event.issue.number }}
+          CORPS: ${{ github.event.issue.body }}
+        run: |
+          coches=$(printf '%s\n' "$CORPS" | grep -cE '^\s*[-*] \[[xX]\]' || true)
+          restantes=$(printf '%s\n' "$CORPS" | grep -cE '^\s*[-*] \[ \]' || true)
+          if [ "$coches" -gt 0 ] && [ "$restantes" -eq 0 ]; then
+            gh issue close "$NUMERO" --reason completed \
+              --comment "Toutes les cases sont cochées : objectif terminé."
+          fi
