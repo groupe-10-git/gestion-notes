@@ -26,9 +26,19 @@ def main(argv=None):
         metavar="FICHIER",
         help="exporter le classement en JSON",
     )
+    parser.add_argument(
+        "--tri",
+        choices=["moyenne", "nom"],
+        default="moyenne",
+        help="ordre d'affichage (par défaut : moyenne)",
+    )
     args = parser.parse_args(argv)
 
     lignes = classer(lire_csv(args.fichier))
+
+    if args.tri == "nom":
+        lignes = sorted(lignes, key=lambda ligne: ligne[1])
+
     for rang, nom, moy in lignes:
         decision = "Admis" if admis(moy) else "Ajourné"
         print(f"{rang:>3}  {nom:<12} {moy:6.2f}  {mention(moy):<11} {decision}")
