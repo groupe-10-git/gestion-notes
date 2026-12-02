@@ -3,8 +3,8 @@
 limite=$((5 * 1024 * 1024))
 erreur=0
 
-fichiers=$(git diff --cached --name-only -z --diff-filter=ACMR | tr '\0' '\n')[ -z "$fichiers" ] && exit 0
-
+fichiers=$(git -c core.quotepath=off diff --cached --name-only --diff-filter=ACMR)
+[ -z "$fichiers" ] && exit 0
 while IFS= read -r f; do
   nom=$(basename "$f")
   case "$nom" in
