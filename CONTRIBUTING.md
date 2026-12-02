@@ -68,6 +68,12 @@ gh pr create --base develop --fill
   - **Pourquoi un merge et pas un rebase à ce stade** : une fois la PR ouverte, la branche est partagée avec le relecteur. Un rebase réécrirait les commits déjà poussés (nouvelles empreintes) et obligerait à un `git push --force` : les commentaires de revue ne correspondraient plus au code, et on pourrait écraser ce qu'un relecteur a récupéré avec `gh pr checkout`.
   - Le `git rebase -i` reste réservé au nettoyage **avant** l'ouverture de la PR, quand personne d'autre n'utilise la branche.
 
+### Fermeture des issues
+
+- Une issue de code se ferme toute seule quand sa pull request, qui contient `Closes #<n°>`, est fusionnée dans `develop`.
+- Une issue dont toutes les cases sont cochées est fermée automatiquement (workflow `fermeture-issues.yml`, voir l'issue #42). C'est utile pour les issues sans pull request, comme le wiki ou les réglages du dépôt.
+- Sur une issue de code, on ne coche les cases qu'**après** la fusion de la pull request, sinon l'issue se fermerait trop tôt.
+
 ## 5. Revue de code
 
 - Au moins **une approbation** d'un autre membre ; l'auteur ne s'approuve jamais.
