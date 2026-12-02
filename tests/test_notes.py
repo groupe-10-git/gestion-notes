@@ -39,3 +39,7 @@ def test_somme_coefficients_invalide():
 
     with pytest.raises(ValueError):
         moyenne([10, 16], [1, -2])
+def test_mention_excellent():
+    assert mention(18) == "Excellent"
+    assert mention(20) == "Excellent"
+    assert mention(17.5) == "Très bien"
