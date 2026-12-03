@@ -43,3 +43,7 @@ def test_mention_excellent():
     assert mention(18) == "Excellent"
     assert mention(20) == "Excellent"
     assert mention(17.5) == "Très bien"
+
+def test_moyenne_liste_vide():
+    with pytest.raises(ValueError):
+        moyenne([])

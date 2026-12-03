@@ -3,6 +3,9 @@
 
 def moyenne(notes, coefficients=None):
     """Calcule la moyenne simple ou pondérée."""
+    if not notes:
+        raise ValueError("Impossible de calculer une moyenne : aucune note.")
+
     if coefficients is None:
         return round(sum(notes) / len(notes), 2)
 
