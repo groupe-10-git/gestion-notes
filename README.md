@@ -88,6 +88,20 @@ Exporter le classement au format JSON :
 python -m gestion_notes donnees/exemple.csv --json classement.json
 ```
 
+Afficher l'aide complète de la ligne de commande :
+
+```bash
+python -m gestion_notes --help
+```
+
+L'option `--export` écrit le classement dans un fichier CSV, tandis que `--json` produit
+un fichier JSON. Les deux options peuvent être utilisées avec la même commande afin de
+générer simultanément les deux formats.
+
+```bash
+python -m gestion_notes donnees/exemple.csv --export classement.csv --json classement.json
+```
+
 ## Tests et qualité du code
 
 Installer les dépendances de développement (déjà inclus dans l'installation) puis lancer :
