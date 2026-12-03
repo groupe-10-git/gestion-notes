@@ -68,12 +68,12 @@ python -m gestion_notes donnees/exemple.csv
 Exemple de sortie avec le fichier fourni :
 
 ```text
-  1  Carine        17.00  Très bien
-  2  Emmanuel      15.00  Bien
-  3  Bella         13.00  Assez bien
-  4  Abena         13.00  Assez bien
-  5  Fanta         11.00  Passable
-  6  Daouda         9.33  Ajourné
+  1  Carine        17.00  Très bien   Admis
+  2  Emmanuel      15.00  Bien        Admis
+  3  Bella         13.00  Assez bien  Admis
+  4  Abena         13.00  Assez bien  Admis
+  5  Fanta         11.00  Passable    Admis
+  6  Daouda         9.33  Ajourné     Ajourné
 ```
 
 Exporter le classement au format CSV :
