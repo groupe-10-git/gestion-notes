@@ -1,0 +1,18 @@
+#!/bin/sh
+# .githooks/commit-msg : refuse un message qui ne suit pas Conventional Commits.
+premiere_ligne=$(sed -n '1p' "$1")
+
+# Messages produits par Git lui-même : acceptés
+case "$premiere_ligne" in
+  "Merge "*|"Revert "*|"fixup! "*|"squash! "*|"amend! "*) exit 0 ;;
+esac
+
+types='feat|fix|docs|style|refactor|test|perf|build|ci|chore|revert'
+if printf '%s\n' "$premiere_ligne" | grep -Eq "^($types)(\([a-z0-9._/-]+\))?!?: .+"; then
+  exit 0
+fi
+
+echo "Message refusé : « $premiere_ligne »" >&2
+echo "Format attendu : type(portée): description   (ex. feat(notes): moyenne pondérée)" >&2
+echo "Types autorisés : $(echo "$types" | tr '|' ' ')" >&2
+exit 1
