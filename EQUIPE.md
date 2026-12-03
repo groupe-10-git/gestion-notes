@@ -1,11 +1,13 @@
 # Équipe
 
-Complétez une ligne par membre. Le login GitHub doit être celui qui apparaît dans l'historique des commits.
+Une ligne par membre. Le login GitHub est celui qui apparaît dans l'historique des commits.
 
 | Nom et prénom | Login GitHub | Spécialité | Rôle principal dans le projet |
 |---|---|---|---|
-| Pamansie Julienne Shekina | Shekinahub| IABD| |
-| Branden Karless LAGMAGO MOBASSO | Branden-git | IABD |  |
-| Tristan Perrier EKWE | perrier08 | IABD |  |
-| LINGOM Anne-Sarah| Anne-Sarah-debug| GL | |
-| NGWA AZEMKOU Daphne Honorine | daphne08-cloud | GL |  |
+| ESSAKA DINH Marcel Axel | marcel0057 | IABD | Chef de projet : administration du dépôt et publication des versions |
+| LAGMAGO MOBASSO Branden Karless | Branden-git | IABD | Qualité : hooks partagés et intégration continue |
+| PAMANSIE Julienne Shekina | Shekinahub | IABD | Documentation et site du projet |
+| EKWE Tristan Perrier | perrier08 | IABD | Débogage et ligne de commande |
+| LINGOM Anne-Sarah | Anne-Sarah-debug | GL | Calculs : corrections et mentions |
+| NGWA AZEMKOU Daphne Honorine | daphne08-cloud | GL | Calculs : moyenne pondérée et export |
+| NGONGANG TCHINCHUI Jonathan Bryan | John2005-dev | IABD | Ligne de commande, statistiques et wiki |
