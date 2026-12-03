@@ -70,11 +70,37 @@ Exemple de sortie avec le fichier fourni :
 ```text
   1  Carine        17.00  Très bien   Admis
   2  Emmanuel      15.00  Bien        Admis
-  3  Bella         13.00  Assez bien  Admis
-  4  Abena         13.00  Assez bien  Admis
+  3  Abena         13.00  Assez bien  Admis
+  4  Bella         13.00  Assez bien  Admis
   5  Fanta         11.00  Passable    Admis
   6  Daouda         9.33  Ajourné     Ajourné
+Promotion : moyenne 13.05 · médiane 13.00 · écart 7.67 · réussite 83.3 %
 ```
+
+### Trier par nom
+
+Le classement utilise le tri par moyenne par défaut. Pour afficher les étudiants par ordre
+alphabétique tout en conservant leur rang d'origine, utilisez `--tri nom` :
+
+```bash
+python -m gestion_notes donnees/exemple.csv --tri nom
+```
+
+```text
+  3  Abena         13.00  Assez bien  Admis
+  4  Bella         13.00  Assez bien  Admis
+  1  Carine        17.00  Très bien   Admis
+  6  Daouda         9.33  Ajourné     Ajourné
+  2  Emmanuel      15.00  Bien        Admis
+  5  Fanta         11.00  Passable    Admis
+Promotion : moyenne 13.05 · médiane 13.00 · écart 7.67 · réussite 83.3 %
+```
+
+Le choix est donc `--tri moyenne` pour le classement par moyenne (mode par défaut) ou
+`--tri nom` pour le classement alphabétique.
+
+Si un étudiant n'a aucune note (par exemple une ligne `Gaston;`), le programme affiche
+un avertissement et ne le classe pas, au lieu de s'arrêter.
 
 Exporter le classement au format CSV :
 
