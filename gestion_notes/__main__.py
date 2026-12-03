@@ -5,6 +5,7 @@ from .classement import classer
 from .export import exporter_csv, exporter_json
 from .lecture import lire_csv
 from .notes import admis, mention
+from .stats import resume_promotion
 
 
 def main(argv=None):
@@ -42,6 +43,15 @@ def main(argv=None):
     for rang, nom, moy in lignes:
         decision = "Admis" if admis(moy) else "Ajourné"
         print(f"{rang:>3}  {nom:<12} {moy:6.2f}  {mention(moy):<11} {decision}")
+
+    if lignes:
+        stats = resume_promotion([moy for _, _, moy in lignes])
+        print(
+            f"Promotion : moyenne {stats['moyenne']:.2f}"
+            f" · médiane {stats['mediane']:.2f}"
+            f" · écart {stats['ecart']:.2f}"
+            f" · réussite {stats['reussite']:.1f} %"
+        )
 
     if args.export:
         exporter_csv(lignes, args.export)
